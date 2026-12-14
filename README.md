@@ -1,5 +1,7 @@
 # ApprovalMax MCP server: connect Claude to ApprovalMax
 
+[![sentry-ai/approvalmax-mcp-server MCP server](https://glama.ai/mcp/servers/sentry-ai/approvalmax-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/sentry-ai/approvalmax-mcp-server)
+
 A read-only [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server that lets Claude, or any other MCP client, read approval requests from [ApprovalMax](https://approvalmax.com), where bills and purchase orders wait for sign-off before they post to Xero. It is for finance teams and accountants who want to ask what is waiting, who decided what and when, what was approved but never reached the ledger, and which approvers are the bottleneck. It runs on your own machine with your own API credentials, and it cannot approve, reject or change anything.
 
 > **Status: beta.** Ported from code that runs in production, and tested here against mocked responses. Not yet verified against a live account from this repository. Please open an issue if something does not match the vendor's API.
@@ -163,6 +165,10 @@ npm run build
 ```
 
 Tests run against mocked HTTP: no test calls ApprovalMax. The few helpers in `src/shared/` (a rate limiter, argument checks and the local token file) are shared with the other Sentry AI connectors.
+
+## Try it on Glama
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/sentry-ai/approvalmax-mcp-server), where you can browse its tools, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you install it.
 
 ## Other connectors from Sentry AI
 
