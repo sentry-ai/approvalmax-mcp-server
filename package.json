@@ -1,0 +1,64 @@
+{
+  "name": "approvalmax-mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ApprovalMax MCP server: read-only approval requests from ApprovalMax for Claude and other MCP clients",
+  "license": "MIT",
+  "author": "Sentry AI Solutions Limited (https://sentrysolutions.ai)",
+  "homepage": "https://github.com/sentry-ai/approvalmax-mcp-server#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sentry-ai/approvalmax-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sentry-ai/approvalmax-mcp-server/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "approvalmax-mcp-server": "./dist/bin.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "claude",
+    "approvalmax",
+    "approvals",
+    "approval-workflow",
+    "accounts-payable",
+    "xero",
+    "bills",
+    "purchase-orders"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "start": "node dist/bin.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}
